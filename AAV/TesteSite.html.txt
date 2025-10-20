@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Onboarding - Auto Avaliar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Fundo preto ousado */
+            color: #d1d5db; 
+        }
+        .header-bg {
+            background-color: #000000;
+            border-bottom: 1px solid #1f2937;
+        }
+        .section {
+            padding: 5rem 1rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-title {
+            font-size: 2.5rem; /* Título maior */
+            font-weight: 800;
+            color: #ffffff;
+            text-align: center;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #9ca3af;
+            text-align: center;
+            max-width: 700px;
+            margin: auto auto 3rem auto;
+        }
+        .card {
+            background-color: #111827; /* Cartões em tom de cinza escuro */
+            color: #d1d5db;
+            border-radius: 0.75rem;
+            padding: 2.5rem 2rem;
+            transition: all 0.3s ease-in-out;
+            border: 1px solid #374151;
+            height: 100%;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #f97316; /* Laranja no hover */
+            box-shadow: 0 0 25px rgba(249, 115, 22, 0.2);
+        }
+        .tool-item {
+            position: relative;
+            background-color: #111827;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid #374151;
+            transition: all 0.3s ease;
+        }
+        .tool-item:hover {
+            transform: scale(1.05);
+            border-color: #f97316;
+            cursor: pointer;
+        }
+        .tooltip {
+            visibility: hidden;
+            width: 220px;
+            background-color: #f97316; /* Tooltip laranja */
+            color: #ffffff;
+            font-weight: 500;
+            text-align: center;
+            border-radius: 6px;
+            padding: 8px;
+            position: absolute;
+            z-index: 1;
+            bottom: 110%;
+            left: 50%;
+            margin-left: -110px;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .tool-item:hover .tooltip {
+            visibility: visible;
+            opacity: 1;
+        }
+        .btn-primary {
+            background-color: #f97316; /* Laranja Auto Avaliar */
+            color: #ffffff;
+            font-weight: 700;
+            padding: 0.875rem 2rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .btn-primary:hover {
+            background-color: #ea580c;
+            transform: scale(1.05);
+        }
+        .resource-card {
+            display: flex;
+            align-items: center;
+            padding: 1.5rem;
+            background-color: #111827;
+        }
+         .resource-card:hover {
+            background-color: #1f2937;
+        }
+        .orange-text {
+            color: #f97316;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header-bg text-white shadow-lg">
+        <div class="max-w-7xl mx-auto py-8 px-4 text-center">
+            <img src="https://www.autoavaliar.com.br/wp-content/uploads/2023/11/logo-autoavaliar-branca.png" alt="Logo Auto Avaliar" class="h-12 mx-auto mb-4">
+            <h1 class="text-4xl md:text-5xl font-extrabold">Central de Onboarding do Comprador</h1>
+            <p class="mt-4 text-lg text-gray-300">Seu guia completo para comprar com <span class="orange-text font-semibold">agilidade, segurança e lucro</span>.</p>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- SEÇÃO 1: VÍDEO GUIA RÁPIDO -->
+        <section id="video" class="section">
+            <h2 class="section-title">1. Comece Por Aqui: <span class="orange-text">O Guia Rápido</span></h2>
+            <p class="section-subtitle">Assista a este vídeo para ter uma visão geral e poderosa da plataforma. Abordamos os pontos essenciais para você começar a comprar de forma mais rápida e segura ainda hoje.</p>
+            <div class="aspect-w-16 aspect-h-9 max-w-4xl mx-auto rounded-lg overflow-hidden shadow-2xl border-4 border-gray-800">
+                <!-- Espaço para incorporar o vídeo -->
+                <div class="bg-black flex items-center justify-center">
+                    <div class="text-center text-white p-8">
+                        <i data-lucide="play-circle" class="w-24 h-24 mx-auto mb-4 text-orange-500 opacity-75"></i>
+                        <h3 class="text-2xl font-bold">Seu Vídeo de Onboarding Aqui</h3>
+                        <p class="text-gray-400">Incorpore o link do seu vídeo do YouTube ou Vimeo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: PILARES DA COMPRA -->
+        <section id="pilares" class="section">
+            <h2 class="section-title">2. Os 3 Pilares da <span class="orange-text">Compra de Performance</span></h2>
+            <p class="section-subtitle">Toda operação de compra de sucesso se baseia nestes três pilares. Explore a estratégia e as ferramentas-chave de cada um.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <i data-lucide="shield-check" class="w-16 h-16 mx-auto mb-4 text-orange-500"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Compra SEGURA</h3>
+                    <p class="text-gray-400">O pilar que protege sua margem de lucro. Entenda como a Proteção Motor e Câmbio e a leitura correta dos anúncios blindam sua aquisição contra prejuízos.</p>
+                </div>
+                <div class="card text-center">
+                    <i data-lucide="zap" class="w-16 h-16 mx-auto mb-4 text-orange-500"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Compra ÁGIL</h3>
+                    <p class="text-gray-400">O pilar que economiza seu tempo. Aprenda a usar o "Compre Já" e os filtros dos campeões para encontrar as melhores oportunidades sem disputas demoradas.</p>
+                </div>
+                <div class="card text-center">
+                    <i data-lucide="crosshair" class="w-16 h-16 mx-auto mb-4 text-orange-500"></i>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Execução ASSERTIVA</h3>
+                    <p class="text-gray-400">O pilar que cria o hábito do sucesso. Domine a "Rotina de 5 Minutos" para analisar o mercado diariamente e nunca mais perder um bom negócio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: CAIXA DE FERRAMENTAS -->
+        <section id="ferramentas" class="section bg-black">
+             <h2 class="section-title">3. Sua Caixa de Ferramentas <span class="orange-text">Interativa</span></h2>
+            <p class="section-subtitle">Passe o mouse sobre as funcionalidades para uma explicação rápida. Para um guia completo, consulte nossa apresentação na Biblioteca de Recursos.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="tool-item">
+                    <i data-lucide="list-plus" class="w-12 h-12 text-orange-500 mx-auto mb-3"></i>
+                    <strong class="text-lg text-white">Lista de Desejos</strong>
+                    <span class="tooltip">Crie alertas automáticos por WhatsApp para os veículos que você procura. Deixe a plataforma trabalhar para você!</span>
+                </div>
+                <div class="tool-item">
+                    <i data-lucide="bot" class="w-12 h-12 text-orange-500 mx-auto mb-3"></i>
+                    <strong class="text-lg text-white">Auto Bid</strong>
+                     <span class="tooltip">Programe lances automáticos para não perder leilões. Defina seu valor máximo e nosso robô faz o resto.</span>
+                </div>
+                <div class="tool-item">
+                    <i data-lucide="filter" class="w-12 h-12 text-orange-500 mx-auto mb-3"></i>
+                    <strong class="text-lg text-white">Filtros Avançados</strong>
+                     <span class="tooltip">Use a "Tabela AAV" para ver preços reais de mercado e ordene por "Menor Tempo" para achar vendedores motivados.</span>
+                </div>
+                <div class="tool-item">
+                    <i data-lucide="file-check-2" class="w-12 h-12 text-orange-500 mx-auto mb-3"></i>
+                    <strong class="text-lg text-white">Análise de Anúncio</strong>
+                     <span class="tooltip">Aprenda a ler os "Itens Avaliados" e as "Condições de Venda" para evitar 99% dos problemas de pós-venda.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: BIBLIOTECA -->
+        <section id="recursos" class="section">
+            <h2 class="section-title">4. Biblioteca de <span class="orange-text">Recursos</span></h2>
+            <p class="section-subtitle">Aqui você encontra materiais de apoio para aprofundar seu conhecimento e consultar sempre que tiver dúvidas.</p>
+            <div class="max-w-3xl mx-auto space-y-4">
+                 <a href="Onboarding_Auto_Avaliar.pdf" target="_blank" class="card resource-card block">
+                    <i data-lucide="file-text" class="w-10 h-10 mr-6 text-orange-500"></i>
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Apresentação Completa de Onboarding</h4>
+                        <p class="text-gray-400">O guia visual em PDF que usamos em nosso treinamento. Baixe e consulte todos os detalhes da plataforma.</p>
+                    </div>
+                </a>
+                <a href="#" class="card resource-card block">
+                    <i data-lucide="list-checks" class="w-10 h-10 mr-6 text-orange-500"></i>
+                    <div>
+                        <h4 class="font-bold text-lg text-white">Checklist Anti-Cancelamento</h4>
+                        <p class="text-gray-400">Um guia prático com 5 passos para verificar antes de cada compra e garantir uma transação tranquila.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        
+        <!-- SEÇÃO 5: PRÓXIMOS PASSOS -->
+        <section id="proximos-passos" class="section">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="section-title">5. Pronto para <span class="orange-text">Começar?</span></h2>
+                <p class="section-subtitle">Sua primeira missão na plataforma é ativar as ferramentas que te trarão os melhores resultados. Acesse agora e:</p>
+                <div class="text-left inline-block my-6 bg-gray-900 p-8 rounded-lg border border-gray-700">
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-white"><i data-lucide="check-circle-2" class="w-6 h-6 mr-3 text-orange-500"></i>Crie <strong>1 alerta</strong> na sua Lista de Desejos.</li>
+                        <li class="flex items-center text-white"><i data-lucide="check-circle-2" class="w-6 h-6 mr-3 text-orange-500"></i><strong>Favorite 3 anunciantes</strong> da sua região.</li>
+                        <li class="flex items-center text-white"><i data-lucide="check-circle-2" class="w-6 h-6 mr-3 text-orange-500"></i>Execute a busca com os <strong>Filtros dos Campeões</strong>.</li>
+                    </ul>
+                </div>
+                <br>
+                <div class="mt-8">
+                    <a href="https://www.autoavaliar.com.br/" target="_blank" class="btn-primary inline-block">
+                        Acessar a Plataforma
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto text-center">
+            <p>&copy; 2025 Auto Avaliar. Todos os direitos reservados.</p>
+            <p class="text-sm text-gray-400 mt-2">Em caso de dúvidas, entre em contato com nosso suporte: (19) 3836-5858</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
+
+
